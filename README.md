@@ -6,7 +6,7 @@
 - 🏆 x3 I’m Microsoft Most Valuable Professional ([MVP](https://mvp.microsoft.com)) in **Microsoft Azure** | [MVP Alumni](https://www.credly.com/badges/662d9ea6-7b05-4229-a3f5-ae684295ca22) .
 - 🏆 I’m Calico Big Cats Ambassador ([Calico Big Cats Program](https://www.tigera.io/project-calico/calico-big-cats-ambassador-program/)).
 - 🗣 I’m an enthusiast of **Cloud☁**, **Cloud Native**, **PowerShell**.
-- 🌱 I'm learn now Rust.
+- 🌱 I'm learn now Quantum Computing (Qiskit | Q# | OpenQASM).
 - 🗣 I'm Speaker and Organizer of [.Net São Paulo](https://www.meetup.com/pt-BR/dotnet-Sao-Paulo/), [DevOps Professionals](https://www.meetup.com/pt-BR/DevOps-Professionals/) and [DevShow Podcast](https://devshow.com.br)
 
 ### Follow me:
